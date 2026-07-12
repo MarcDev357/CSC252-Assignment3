@@ -1,3 +1,21 @@
+/******************************************************************************
+ * Project:      CSC252 Assignment 3 - Group Project
+ * Program:      Person Class Hierarchy
+ * Course:       CSC252 Programming in C++
+ *
+ * Team Members:
+ *   - Marcus Wiggs
+ *   - Malachi Uche
+ *   - Eduardo Uribe
+ *
+ * Description:
+ *   This program demonstrates inheritance, virtual functions, function
+ *   overriding, and runtime polymorphism using a hierarchy of Person,
+ *   Student, Employee, Faculty, and Staff classes.
+ *
+ * Date:         July 2026
+ ******************************************************************************/
+
 #include <iostream>
 #include <string>
 #include <vector>

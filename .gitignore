@@ -67,4 +67,14 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
-/.vs
+
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal

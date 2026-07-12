@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../PersonProject/PersonProject.vcxproj" />
+  <Project Path="CSC252-Assignment3.vcxproj" />
+</Solution>

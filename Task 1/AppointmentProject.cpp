@@ -1,3 +1,23 @@
+/******************************************************************************
+ * Project:      CSC252 Assignment 3 - Group Project
+ * Program:      Appointment Class Hierarchy
+ * Course:       CSC252 Programming in C++
+ *
+ * Team Members:
+ *   - Marcus Wiggs
+ *   - Malachi Uche
+ *   - Eduardo Uribe
+ *
+ * Description:
+ *   This program demonstrates inheritance, abstract classes, pure virtual
+ *   functions, runtime polymorphism, and vectors of base-class pointers.
+ *
+ *   The user enters a date, and the program displays all appointments that
+ *   occur on that date.
+ *
+ * Date:         July 12, 2026
+ ******************************************************************************/
+
 #include <iostream>
 #include <string>
 #include <vector>

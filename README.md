@@ -21,12 +21,7 @@ CSC252-Assignment3/
 ├── README.md
 │
 ├── AppointmentProject/
-│   ├── AppointmentProject.vcxproj
 │   └── AppointmentProgram.cpp
 │
 ├── PersonProject/
-│   ├── PersonProject.vcxproj
 │   └── PersonProgram.cpp
-│
-└── Documentation/
-    └── CSC252 Assignment 3 submission document
